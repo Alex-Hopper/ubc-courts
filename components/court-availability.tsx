@@ -31,8 +31,8 @@ function courtNumber(name: string) {
 
 function dayHours(date: string) {
   const weekday = new Date(`${date}T12:00:00Z`).getUTCDay();
-  const closingHour = weekday === 1 ? 20 : 22;
-  return Array.from({ length: closingHour - 9 }, (_, index) => (index + 9) * 60);
+  const closingHour = weekday === 1 ? 20 : 23;
+  return Array.from({ length: closingHour - 8 }, (_, index) => (index + 8) * 60);
 }
 
 type BookingTier = "public" | "pass" | "not-yet";
